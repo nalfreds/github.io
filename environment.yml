@@ -1,0 +1,12 @@
+name: toronto-network
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - osmnx>=1.7
+  - geopandas>=0.14
+  - shapely>=2.0
+  - pandas>=2.0
+  - pip
+  - pip:
+      - toronto-network @ file:.

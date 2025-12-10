@@ -1,0 +1,4 @@
+osmnx>=1.7.0
+geopandas>=0.14
+shapely>=2.0
+pandas>=2.0
